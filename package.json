@@ -1,0 +1,13 @@
+{
+  "name": "nitw_ri",
+  "version": "1.0.0",
+  "description": "AI VisionGuard is a local, single-user workspace for object detection and controlled digital robustness experiments. It runs a pretrained Torchvision Faster R-CNN detector, draws predictions over uploaded images, applies selected image transformations, and compares predictions with a documented IoU matching policy. No account, database, or external analysis service is used.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

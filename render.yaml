@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: visionguard
+    runtime: docker
+    plan: 1c-2g
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
